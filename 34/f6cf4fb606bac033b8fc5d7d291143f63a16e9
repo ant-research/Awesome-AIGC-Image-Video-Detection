@@ -1,0 +1,23 @@
+README.md
+  s_aa1b1a4420ec1d::t_33b74ea61cbff1 32,34
+docs/hot-events.md
+  s_aa1b1a4420ec1d::t_d3a72a6f490e1d 16-17
+docs/research-papers.md
+  s_aa1b1a4420ec1d::t_02db200abab7b6 25,46
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "34f6cf4fb606bac033b8fc5d7d291143f63a16e9",
+  "prompts": {},
+  "sessions": {
+    "s_aa1b1a4420ec1d": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1aade-eea4-7e50-9b99-daaa7754c938",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "YuZijian <yuzijian.yzj@antgroup.com>"
+    }
+  }
+}

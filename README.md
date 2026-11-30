@@ -29,7 +29,9 @@ A curated collection of the latest research and resources on AI-Generated Image 
 
 ## 🔥 Hot Events
 
-> Last updated: 2026-11-27
+> Last updated: 2026-11-30
+
+<!-- Homepage limit: 20 events, including the two team results at the end. -->
 
 - 2026-11-26 · [inclusionAI releases Ming-Image-0.2-Design weights](https://huggingface.co/inclusionAI/Ming-Image-0.2-Design)
 - 2026-11-24 · [Sand.ai launches MAGI-2 for up to 30 seconds of synchronized audio and video](https://sand.ai/blog/magi-2)
@@ -37,13 +39,16 @@ A curated collection of the latest research and resources on AI-Generated Image 
 - 2026-11-23 · [US states sue over sexualized images generated with Grok](https://apnews.com/article/452cc64e7169a55868f797982d0e8238)
 - 2026-11-17 · [Microsoft releases MAI Image 2.7 and Flash for image generation and localized editing](https://microsoft.ai/news/introducing-mai-image-2-7/)
 - 2026-11-11 · [MiniMax releases H3-Image weights for 4K image generation and editing](https://www.minimax.io/blog/minimax-h3-image)
+- 2026-11-10 · [Adobe brings its Creative Agent to Firefly image and video workflows](https://news.adobe.com/news/2026/11/adobe-firefly-expands)
 - 2026-11-04 · [OpenAI releases Images 2.6 with animated GIF generation and finer editing controls](https://openai.com/index/introducing-images-2-6/)
 - 2026-10-28 · [AP investigates manipulated videos impersonating real people in Senate races](https://apnews.com/article/c52f2c1720a0bb1ea86545d260aaf969)
+- 2026-10-28 · [抖音公布治理滥用 AI 的恶意营销账号案例](https://news.fznews.com.cn/gngj/20261029/41ilx2u53c.shtml)
 - 2026-10-27 · [UK police report £24.3 million in losses from AI-enabled investment scams](https://www.cityoflondon.police.uk/news/city-of-london/news/2026/october/report-fraud-warning-after-24.3-million-stolen-through-ai-enabled-investment-endorsement-schemes/)
 - 2026-10-27 · [DeepMind introduces Genie 4](https://deepmind.google/blog/genie-4-a-new-generation-of-world-simulation/)
 - 2026-10-15 · [快手发布可灵 4.0，支持最长 30 秒的视频生成](https://ir.kuaishou.com/zh-hans/news-releases/news-release-details/kelingaixinyidaimoxingklin1g-40zhengshishangxian/)
 - 2026-10-10 · [Nikon withdraws microscopy video prize after reviewing AI use](https://www.abc.net.au/news/2026-10-10/winner-of-nikon-small-world-in-motion-competition-ai-generated/107251164)
 - 2026-09-15 · [Apple introduces Reference Image for verifiable photography](https://security.apple.com/blog/apple-reference-image/)
+- 2026-09-07 · [最高法发布涉人工智能纠纷裁判意见](https://www.court.gov.cn/zixun/xiangqing/511101.html)
 - 2025-12-18 · [Gemini adds SynthID checks for Google AI video](https://blog.google/innovation-and-ai/products/verify-google-ai-videos-gemini-app/)
 - 2025-09-01 · [《人工智能生成合成内容标识办法》施行](https://www.cac.gov.cn/2025-03/14/c_1743654684782215.htm)
 - [⭐️ 蚂蚁安全实验室获CVPR26 AIGC图像检测挑战赛冠军](https://mp.weixin.qq.com/s/xlvP_rkyaLD0Pfp4g3Jwdw)

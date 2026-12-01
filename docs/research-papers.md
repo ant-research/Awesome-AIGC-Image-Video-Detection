@@ -137,6 +137,8 @@
 
 | Title | Venue & Year | Modality | Highlights/Keywords | Code |
 | --- | --- | --- | --- | --- |
+| [Reading, Not Adapting: Unlocking Frozen Visual Knowledge for AI-Generated Image Detection](https://arxiv.org/abs/2611.34719) | arXiv 2026 | `[I]` | ReMoT, RGB and Wavelet Views, Frozen DINOv3 | [Code](https://github.com/yunncheng/ReMoT) · [Weights](https://huggingface.co/Yunncheng/ReMoT) |
+| [AIGI-26: A Benchmark for AI-Generated Image Detection Across Diverse Modern Generators](https://arxiv.org/abs/2611.30236) | arXiv 2026 | `[I]` | MAFDNet, Fixed Forensic Filters, Fourier Magnitude and Phase | [Code](https://github.com/Dingding250/AIGI-26) |
 | [Structured Local Differential Modeling for AI-Generated Image Detection](https://arxiv.org/abs/2608.12811) | Arxiv 2026 | `[I]` | RippleNet, Local Differential Signals, Low-SNR Forgery Traces | N/A |
 | [Dual Data Alignment Makes AI-Generated Image Detector Easier Generalizable](https://arxiv.org/pdf/2505.14359) | NeurIPS 2025 (Spotlight) | `[I]` | Dual-domain Alignment, Frequency-level Bias, VAE Reconstruction | [GitHub](https://github.com/roy-ch/Dual-Data-Alignment) |
 | [D3QE: Learning Discrete Distribution Discrepancy-aware Quantization Error for Autoregressive-Generated Image Detection](https://openaccess.thecvf.com/content/ICCV2025/html/Zhang_D3QE_Learning_Discrete_Distribution_Discrepancy-aware_Quantization_Error_for_Autoregressive-Generated_Image_ICCV_2025_paper.html) | ICCV 2025 | `[I]` | Discrete Distribution Discrepancy-aware Transformer, Vector Quantized Variational AutoEncoder | [Github](https://github.com/Zhangyr2022/D3QE) |

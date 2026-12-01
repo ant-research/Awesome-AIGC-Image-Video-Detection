@@ -29,7 +29,7 @@ A curated collection of the latest research and resources on AI-Generated Image 
 
 ## 🔥 Hot Events
 
-> Last updated: 2026-11-30
+> Last updated: 2026-12-01
 
 <!-- Homepage limit: 20 events, including the two team results at the end. -->
 
@@ -39,7 +39,6 @@ A curated collection of the latest research and resources on AI-Generated Image 
 - 2026-11-23 · [US states sue over sexualized images generated with Grok](https://apnews.com/article/452cc64e7169a55868f797982d0e8238)
 - 2026-11-17 · [Microsoft releases MAI Image 2.7 and Flash for image generation and localized editing](https://microsoft.ai/news/introducing-mai-image-2-7/)
 - 2026-11-11 · [MiniMax releases H3-Image weights for 4K image generation and editing](https://www.minimax.io/blog/minimax-h3-image)
-- 2026-11-10 · [Adobe brings its Creative Agent to Firefly image and video workflows](https://news.adobe.com/news/2026/11/adobe-firefly-expands)
 - 2026-11-04 · [OpenAI releases Images 2.6 with animated GIF generation and finer editing controls](https://openai.com/index/introducing-images-2-6/)
 - 2026-10-28 · [AP investigates manipulated videos impersonating real people in Senate races](https://apnews.com/article/c52f2c1720a0bb1ea86545d260aaf969)
 - 2026-10-28 · [抖音公布治理滥用 AI 的恶意营销账号案例](https://news.fznews.com.cn/gngj/20261029/41ilx2u53c.shtml)
@@ -49,6 +48,7 @@ A curated collection of the latest research and resources on AI-Generated Image 
 - 2026-10-10 · [Nikon withdraws microscopy video prize after reviewing AI use](https://www.abc.net.au/news/2026-10-10/winner-of-nikon-small-world-in-motion-competition-ai-generated/107251164)
 - 2026-09-15 · [Apple introduces Reference Image for verifiable photography](https://security.apple.com/blog/apple-reference-image/)
 - 2026-09-07 · [最高法发布涉人工智能纠纷裁判意见](https://www.court.gov.cn/zixun/xiangqing/511101.html)
+- 2026-05-19 · [OpenAI announces image provenance and verification tools](https://openai.com/index/advancing-content-provenance/)
 - 2025-12-18 · [Gemini adds SynthID checks for Google AI video](https://blog.google/innovation-and-ai/products/verify-google-ai-videos-gemini-app/)
 - 2025-09-01 · [《人工智能生成合成内容标识办法》施行](https://www.cac.gov.cn/2025-03/14/c_1743654684782215.htm)
 - [⭐️ 蚂蚁安全实验室获CVPR26 AIGC图像检测挑战赛冠军](https://mp.weixin.qq.com/s/xlvP_rkyaLD0Pfp4g3Jwdw)
@@ -70,11 +70,12 @@ A curated collection of the latest research and resources on AI-Generated Image 
 | Benchmark | Paper | Venue & Year | Modality | Notes | Real Source | Fake Source/Generator | Annotation | Scale | Download |
 | :-------- | :---- | :----------- | :------- | :------ | :---------- | :-------------------- | :--------- | :---- | :------- |
 | WildAIGC-Bench | [WildAIGC-Bench: Can AI Image Detectors Handle the Wild? A Benchmark of Generated and Edited Images in Online Circulation](https://arxiv.org/abs/2610.28087) | Arxiv 2026 | `[I]` | In-the-Wild AIGI Benchmark, Human-Verified News Labels, Online-Circulation Artifacts | 638 source-reviewed real photographs (v3) | Generated/edited images circulating on news, fact-checking and social-media sites | `Au` | 1,238 (600 AI + 638 real; v3) | [WildAIGC-Bench](https://huggingface.co/datasets/yuzj1997yzj/WildAIGC-Bench) <br> [Code](https://github.com/YuZijian/WildAIGC-Bench) <br> [Project](https://yuzijian.github.io/WildAIGC-Bench/) |
-| DF26 | [DF26: We Cannot Tell Fake From Real Anymore](https://arxiv.org/abs/2609.07369) | Arxiv 2026 | `[V]` | Modern-Generator AIGV Benchmark, Public-Speaking Scenarios, Evaluation-Only Closed Subset | OpenVid-1M, TalkingCelebs, MAVOS-DD | 7 recent T2V/I2V models: Wan2.6, Veo 3.1, Grok Imagine 1.0, Kling 3.0 (closed); Wan2.2-A14B, HunyuanVideo 1.5, LTX 2.3 (open) | `Au` | 2.7K (271 real + 2,420 fake, 1280×720) | [DF26](https://huggingface.co/datasets/DF26/DF26) (controlled access) |
 | DailyBench | [DailyBench: A Unified Benchmark for AI-Generated and Manipulated Images from Modern Generative Models](https://arxiv.org/abs/2607.24016) | Arxiv 2026 (v3 2026-09-01) | `[I]` | Unified AI-Generated Image Detection Testbed, FakeBench + ManipulationBench, Per-Generator Pairs | LAION-Aesthetics V2 | T2I: SD3.5-Large, FLUX.1, FLUX.2, Qwen-Image-2512, Z-Image, Nano Banana 2, GPT-Image 2; Edit: FLUX-Fill (random/object mask), FLUX.2-klein-9B, Qwen-Image-Edit-2511, Step1X-Edit-v1p2 | `Au` | 270K（v3：FakeBench ≈185K + ManipulationBench ≈75K） | [DailyBench](https://modelscope.cn/datasets/WhiteJiang/DailyBench) <br> [Project](https://dailybench.github.io/) |
 | FraudBench | [FraudBench: A Multimodal Benchmark for Detecting AI-Generated Fraudulent Refund Evidence](https://arxiv.org/pdf/2605.08820) | Arxiv 2026 | `[M]` | Fraudulent Refund Detection (ECommerce) | User-review images from e-commerce, food delivery and travel services | 12 editing and generation models (paper v2) | `Au` | — | [FraudBench](https://huggingface.co/datasets/TristanYan/FraudBench) |
 | ActivityForensics | [ActivityForensics: A Comprehensive Benchmark for Localizing Manipulated Activity in Videos](https://openaccess.thecvf.com/content/CVPR2026/html/Bao_ActivityForensics_A_Comprehensive_Benchmark_for_Localizing_Manipulated_Activity_in_Videos_CVPR_2026_paper.html) | CVPR 2026 | `[V]` | Action-level AIGC in videos | — | — | `Au`, `Lo` (temporal) | 6K | [Dataset](https://huggingface.co/datasets/ActivityForensics/ActivityForensics) |
+| AIGVDBench | [Your One-Stop Solution for AI-Generated Video Detection](https://arxiv.org/pdf/2601.11035) | CVPR 2026 | `[V]` | — | OpenVid-HD | 31 generation models | `Au` | 440k | [AIGVDBench](https://huggingface.co/datasets/AIGVDBench/AIGVDBench) |
 | GenVidBench | [GenVidBench: A 6-Million Benchmark for AI-Generated Video Detection](https://arxiv.org/pdf/2501.11340) | AAAI 2026 | `[V]` | — | — | — | `Au` | 6.78M | [GenVidBench](https://huggingface.co/datasets/jian-0/GenVidBench/tree/main) |
+| Community Forensics | [Community Forensics: Using Thousands of Generators to Train Fake Image Detectors](https://openaccess.thecvf.com/content/CVPR2025/html/Park_Community_Forensics_Using_Thousands_of_Generators_to_Train_Fake_Image_CVPR_2025_paper.html) | CVPR 2025 | `[I]` | — | LAION, ImageNet, COCO, FFHQ, CelebA, MetFaces, AFHQ, etc. | 4803 generators (Latent Diffusion, GAN, Autoregressive, Pixel Diffusion, Commercial) | `Au` | 2.7M | [Dataset downloads](https://jespark.net/projects/2024/community_forensics/download_dataset.html) |
 | Chameleon | [A Sanity Check for AI-Generated Image Detection](https://arxiv.org/abs/2406.19435) | ICLR 2025 | `[I]` | — | Unsplash | Midjourney, DALLE-3, Stable Diffusion (various LoRA fine-tuned) | `Au` | 26K | [Author access instructions](https://github.com/shilinyan99/AIDE) (email request; noncommercial use) |
 | WildFake | [WildFake: A Large-scale Challenging Dataset for AI-Generated Images Detection](https://arxiv.org/pdf/2402.11843) | AAAI 2025 | `[I]` | — | — | — | `Au` | 3.7M | [WildFake](https://modelscope.cn/datasets/hy2628982280/WildFake/summary) |
 | DF40 | [DF40: Toward Next-Generation Deepfake Detection](https://arxiv.org/abs/2406.13495) | NeurIPS 2024 | `[I]` `[V]` | — | — | — | `Au` | 0.1M+ videos, 1M+ images | [DF40](https://github.com/YZY-stack/DF40) |
@@ -102,11 +103,11 @@ A curated collection of the latest research and resources on AI-Generated Image 
 | [AGIDefect-4K: A Richly Annotated Dataset for AI-Generated Image Defect Detection, Localization and Explanation](https://arxiv.org/abs/2608.20713) | ACM MM 2026 | `[I]` | AGIDefect-4K Dataset, Hierarchical Defect Annotation, MLLM Baseline (AGIDA) | [GitHub](https://github.com/sxfly99/AGIDefect-4K) |
 | [PATE-Forensics: Perception-as-Tool for Explainable Deepfake Forensics with General-Purpose MLLMs](https://arxiv.org/abs/2608.18573) | IJCAI 2026 Workshop | `[I]` | Perception-as-Tool, DINOv3 Forensic Perception Tool, General-Purpose MLLM Explanation | [GitHub](https://github.com/yqli00000/PATE-Forensics) |
 | [VidForensics-M1: Meta-Detection Reinforcement Learning with Verifiable Temporal Grounding for AI-Generated Video Forensics](https://arxiv.org/abs/2608.11201) | Arxiv 2026 | `[V]` | Meta-Detection RL, Verifiable Temporal Grounding, Evidence-Guided Reward Redistribution | N/A |
+| [Detecting AI-Generated Video: A Vision-Language Dual-View Survey](https://arxiv.org/abs/2607.10787) | ACL 2026 Findings | `[V]` | [Survey] Vision-Language Dual-View Taxonomy, Factual Fidelity Verification, Cross-modal Consistency | N/A |
 | [TranX-Adapter: Bridging Artifacts and Semantics within MLLMs for Robust AI-generated Image Detection](https://arxiv.org/abs/2602.21716) | ICML 2026 | `[I]` | Artifact feature and Semantic feature fusion | [GitHub](https://github.com/DreamMr/TranX-Adapter) |
 | [VideoVeritas: AI-Generated Video Detection via Perception Pretext Reinforcement Learning](https://proceedings.mlr.press/v306/tan26b.html) | ICML 2026 | `[V]` | Perception Pretext RL, Fact-based Reasoning, MintVid Dataset | [GitHub](https://github.com/EricTan7/VideoVeritas) |
 | [Veritas: Generalizable deepfake detection via pattern-aware reasoning](https://arxiv.org/pdf/2508.21048) | ICLR 2026(Oral) | `[I]` | Pattern-aware Reasoning, HydraFake Dataset | [Github](https://github.com/EricTan7/Veritas) |
 | [VidGuard-R1: AI-Generated Video Detection and Explanation via Reasoning MLLMs and RL](https://arxiv.org/abs/2510.02282) | ICLR 2026 | `[V]` | Multi-stage RL (GRPO), Time Artifacts, Video Detection Dataset | [GitHub](https://github.com/kyoungjunpark/VidGuard-R1) |
-| [GenVideoLens: Where LVLMs Fall Short in AI-Generated Video Detection?](https://arxiv.org/pdf/2603.18625) | Arxiv 2026 | `[V]` | GenVideoLens benchmark | N/A |
 | [BusterX++: Towards Unified Cross-Modal AI-Generated Content Detection and Explanation with MLLM](https://www.alphaxiv.org/pdf/2507.14632) | Arxiv 2025 | `[M]` | RL Post-training, Cross-Modal, Thinking Reward Mechanism | [Github](https://github.com/l8cv/BusterX) |
 | [Spot the Fake: Large Multimodal Model-Based Synthetic Image Detection with Artifact Explanation](https://arxiv.org/pdf/2503.14905) | NeurIPS 2025 | `[I]` | FakeClue Dataset, Fine-grained Artifact Clues, Artifact Explanation | [GitHub](https://github.com/opendatalab/FakeVLM) |
 | [LEGION: Learning to Ground and Explain for Synthetic Image Detection](https://arxiv.org/pdf/2503.15264) | ICCV 2025 | `[I]` | SynthScars Dataset, Defender & Controller, Image Refinement | [GitHub](https://github.com/opendatalab/LEGION) |
@@ -122,6 +123,7 @@ A curated collection of the latest research and resources on AI-Generated Image 
 
 | Title | Venue & Year | Modality | Highlights/Keywords | Code |
 | --- | --- | --- | --- | --- |
+| [Where Detectors Fail: Probing Generative Space for Generalizable AI-Generated Image Detection](https://proceedings.mlr.press/v306/cao26s.html) | ICML 2026 | `[I]` | Detector-Guided Sampling, Hard Examples, Cross-Generator Generalization | [Detector weights](https://www.modelscope.cn/models/shuinishaojiu/PROBE-AIGI-Detection) |
 | [Less Supervision, Better Generalization: Weakly Supervised Fake Region Localization in Diffusion-Edited Images](https://arxiv.org/abs/2609.36882) | NeurIPS 2026 | `[I]` | ReGFLoW, First Weakly Supervised Diffusion-Edit Localization, Image-Level Labels Only, Diffusion Reconstruction Error as Dense Guidance, Artifact-Centric MIL | N/A |
 | [LoRC: Detecting AI-Generated Images via Low-Rank Collapse in Semantic Residuals](https://arxiv.org/abs/2608.20882) | ECCV 2026 (Spotlight) | `[I]` | Low-Rank Collapse Signature, Semantic-Residual Decoupling, Cross-model Generalization | N/A |
 | [Harnessing CLIP and DINO: An Uncertainty-Aware Cascaded Fusion Network for Generalizable Deepfake Image Detection](https://arxiv.org/abs/2609.07670) | Arxiv 2026 | `[I]` | UCF-Net, CLIP Semantic + DINO Structural Priors, Layer-wise Expert Aggregation, Entropy-based Uncertainty Fusion, 4M-image Unified Benchmark, Cross-generator Evaluation | [GitHub](https://github.com/XavierJiezou/UCF-Net) |
@@ -131,7 +133,6 @@ A curated collection of the latest research and resources on AI-Generated Image 
 | [No Pixel Left Behind: A Detail-Preserving Architecture for Robust High-Resolution AI-Generated Image Detection](https://arxiv.org/pdf/2508.17346) | ICLR 2026 | `[I]` | Detail-preserving dual-path architecture, Multi-task learning, HiRes-50K benchmark | N/A |
 | [DINO-Detect: A Simple yet Effective Framework for Blur-Robust AI-Generated Image Detection](https://arxiv.org/pdf/2511.12511) | Arxiv 2025 | `[I]` | Blur Robustness, Knowledge Distillation, DINOv3 | [Github](https://github.com/JiaLiangShen/Dino-Detect-for-blur-robust-AIGC-Detection) |
 | [A Bias-Free Training Paradigm for More General AI-generated Image Detection](https://arxiv.org/pdf/2412.17671) | CVPR 2025 | `[I]` | Bias-Free, Semantic Alignment, Stable Diffusion Self-conditioning | [Github](https://github.com/grip-unina/B-Free) |
-| [Forensics Adapter: Adapting CLIP for Generalizable Face Forgery Detection](https://arxiv.org/pdf/2411.19715) | CVPR 2025 | `[I]` | CLIP, Blending Boundaries, Forgery-aware Prompt Learning | [Github](https://github.com/OUC-VAS/ForensicsAdapter) |
 
 #### Video Spatiotemporal Modeling
 *Methods that exploit temporal inconsistencies, motion patterns, and spatiotemporal artifacts in AI-generated videos.*

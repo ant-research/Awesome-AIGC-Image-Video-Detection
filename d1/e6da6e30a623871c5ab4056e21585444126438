@@ -1,0 +1,19 @@
+README.md
+  s_aa1b1a4420ec1d::t_cda3a4c6f4bab4 32,51,76,78,106,126
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "d1e6da6e30a623871c5ab4056e21585444126438",
+  "prompts": {},
+  "sessions": {
+    "s_aa1b1a4420ec1d": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1aade-eea4-7e50-9b99-daaa7754c938",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "YuZijian <yuzijian.yzj@antgroup.com>"
+    }
+  }
+}

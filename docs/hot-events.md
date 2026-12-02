@@ -13,6 +13,8 @@ Selected events in AI-generated image and video detection, provenance and real-w
 
 ### November 2026
 
+- **2026-11-30** · `Policy` · [Celebrities back protections against AI abuses](https://www.equity.org.uk/news/2026/celebrities-back-protections-against-ai-abuses) — More than 5,000 Equity members signed an open letter asking the UK government to give people control over unauthorised AI replicas of their likeness.
+
 - **2026-11-26** · `Release` · [inclusionAI releases Ming-Image-0.2-Design weights](https://huggingface.co/inclusionAI/Ming-Image-0.2-Design) — The text-to-image model targets graphic design, including text rendering and complex layouts.
 
 - **2026-11-24** · `Release` · [Sand.ai launches MAGI-2 for up to 30 seconds of synchronized audio and video](https://sand.ai/blog/magi-2) — The 480B-parameter model supports 1080p output at 25 fps, up to 20 image, video and audio references, and targeted video edits.

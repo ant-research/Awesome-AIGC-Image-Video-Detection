@@ -11,6 +11,12 @@ Selected events in AI-generated image and video detection, provenance and real-w
 
 ## 2026
 
+### December 2026
+
+- **2026-12-02** · `Policy` · [EU marking and detection deadline takes effect for existing generative AI systems](https://ai-act-service-desk.ec.europa.eu/en/faq) — Providers of covered systems placed on the market before 2 August 2026 reach their Article 50(2) compliance deadline for machine-readable marking of synthetic outputs, including images and video.
+
+- **2026-12-01** · `Release` · [Baidu releases Unlimited-SVG for redrawing images as editable vector graphics](https://github.com/baidu/Unlimited-SVG) — The model uses 0.5B active parameters to convert a raster image into SVG elements that can be edited individually. [Model weights](https://huggingface.co/baidu/Unlimited-SVG)
+
 ### November 2026
 
 - **2026-11-30** · `Policy` · [Celebrities back protections against AI abuses](https://www.equity.org.uk/news/2026/celebrities-back-protections-against-ai-abuses) — More than 5,000 Equity members signed an open letter asking the UK government to give people control over unauthorised AI replicas of their likeness.

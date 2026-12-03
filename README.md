@@ -29,10 +29,11 @@ A curated collection of the latest research and resources on AI-Generated Image 
 
 ## 🔥 Hot Events
 
-> Last updated: 2026-12-01
+> Last updated: 2026-12-03
 
 <!-- Homepage limit: 20 events, including the two team results at the end. -->
 
+- 2026-12-02 · [EU marking and detection deadline takes effect for existing generative AI systems](https://ai-act-service-desk.ec.europa.eu/en/faq)
 - 2026-11-26 · [inclusionAI releases Ming-Image-0.2-Design weights](https://huggingface.co/inclusionAI/Ming-Image-0.2-Design)
 - 2026-11-24 · [Sand.ai launches MAGI-2 for up to 30 seconds of synchronized audio and video](https://sand.ai/blog/magi-2)
 - 2026-11-24 · [公安部网安局公布10起使用AI工具编造传播网络谣言案例](https://society.people.com.cn/n1/2026/1124/c1008-40839556.html)
@@ -41,7 +42,6 @@ A curated collection of the latest research and resources on AI-Generated Image 
 - 2026-11-11 · [MiniMax releases H3-Image weights for 4K image generation and editing](https://www.minimax.io/blog/minimax-h3-image)
 - 2026-11-04 · [OpenAI releases Images 2.6 with animated GIF generation and finer editing controls](https://openai.com/index/introducing-images-2-6/)
 - 2026-10-28 · [AP investigates manipulated videos impersonating real people in Senate races](https://apnews.com/article/c52f2c1720a0bb1ea86545d260aaf969)
-- 2026-10-28 · [抖音公布治理滥用 AI 的恶意营销账号案例](https://news.fznews.com.cn/gngj/20261029/41ilx2u53c.shtml)
 - 2026-10-27 · [UK police report £24.3 million in losses from AI-enabled investment scams](https://www.cityoflondon.police.uk/news/city-of-london/news/2026/october/report-fraud-warning-after-24.3-million-stolen-through-ai-enabled-investment-endorsement-schemes/)
 - 2026-10-27 · [DeepMind introduces Genie 4](https://deepmind.google/blog/genie-4-a-new-generation-of-world-simulation/)
 - 2026-10-15 · [快手发布可灵 4.0，支持最长 30 秒的视频生成](https://ir.kuaishou.com/zh-hans/news-releases/news-release-details/kelingaixinyidaimoxingklin1g-40zhengshishangxian/)

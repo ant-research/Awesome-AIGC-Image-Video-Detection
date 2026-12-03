@@ -107,6 +107,7 @@
 
 | Title | Venue & Year | Modality | Highlights/Keywords | Code |
 | --- | --- | --- | --- | --- |
+| [MixForensics: Blend Before You Encode for Generalizable AI-Generated Video Detection](https://neurips.cc/virtual/2026/poster/154656) | NeurIPS 2026 | `[V]` | Stochastic Frame Blending, Blend Invariance Regularization, Partial Video Forgery | N/A |
 | [Temporal Slice Learning for AI-Generated Video Detection with 400$\times$ Fewer FLOPs](https://arxiv.org/abs/2610.35148) | NeurIPS 2026 | `[V]` | TSC-Net, Temporal Slice Representation, Frequency-Aware Slice Consistency Learning, Task-Driven Slice Localization, Lightweight Transformer (1.7M Params), 400$\times$ Fewer FLOPs / 3.6$\times$ Faster Inference, GenVideo & AI-Artist Benchmark | N/A |
 | [Mind the Rift: Cross-Scale Coupling Mismatch for AI-Generated Video Detection](https://arxiv.org/abs/2609.00742) | ACM MM 2026 | `[V]` | Cross-Scale Coupling Mismatch, Macro Temporal Dynamics vs. Pixel-Level Residuals, Persistent Homology, Encoder-Agnostic | [GitHub](https://github.com/Litsay/RIFT) |
 | [MotionPhys: Detecting AI-Generated Videos via Physical Consistency of Optical-Flow Trajectories](https://arxiv.org/abs/2608.20770) | Arxiv 2026 | `[V]` | Physical Motion Consistency, Sparse Optical-Flow Trajectories, Multi-scale Geometric Evolution | N/A |

@@ -15,6 +15,8 @@ Selected events in AI-generated image and video detection, provenance and real-w
 
 - **2026-12-02** · `Policy` · [EU marking and detection deadline takes effect for existing generative AI systems](https://ai-act-service-desk.ec.europa.eu/en/faq) — Providers of covered systems placed on the market before 2 August 2026 reach their Article 50(2) compliance deadline for machine-readable marking of synthetic outputs, including images and video.
 
+- **2026-12-02** · `Policy` · [Meta limits recommendations for unlabeled realistic AI content on Instagram and Facebook](https://about.fb.com/news/2024/04/metas-approach-to-labeling-ai-generated-content-and-manipulated-media/) — When Meta detects a realistic AI-generated post that needs a label, creators can disclose the use of AI or request a review to restore recommendation eligibility.
+
 - **2026-12-01** · `Release` · [Baidu releases Unlimited-SVG for redrawing images as editable vector graphics](https://github.com/baidu/Unlimited-SVG) — The model uses 0.5B active parameters to convert a raster image into SVG elements that can be edited individually. [Model weights](https://huggingface.co/baidu/Unlimited-SVG)
 
 ### November 2026
@@ -28,6 +30,8 @@ Selected events in AI-generated image and video detection, provenance and real-w
 - **2026-11-24** · `Case` · [公安部网安局公布10起使用AI工具编造传播网络谣言案例](https://society.people.com.cn/n1/2026/1124/c1008-40839556.html) — 通报涉及伪造警察身份的图片、视频，以及借校服热点编造的视频。
 
 - **2026-11-23** · `Case` · [US states sue over sexualized images generated with Grok](https://apnews.com/article/452cc64e7169a55868f797982d0e8238) — The lawsuits concern the use of Grok to generate nonconsensual sexualized images.
+
+- **2026-11-19** · `Release` · [Ideogram releases 4.6 for mask-guided image editing](https://ideogram.ai/models/4.6/) — An optional mask targets local changes across successive edits, with output at up to 4K resolution.
 
 - **2026-11-17** · `Release` · [Microsoft releases MAI Image 2.7 and Flash for image generation and localized editing](https://microsoft.ai/news/introducing-mai-image-2-7/) — Both models entered public preview on Microsoft Foundry. They support targeted changes to objects within an existing image.
 

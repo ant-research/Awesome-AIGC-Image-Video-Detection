@@ -22,6 +22,7 @@
 
 | Title | Venue & Year | Modality | Highlights/Keywords | Code |
 | --- | --- | --- | --- | --- |
+| [The Coherence Trap: When MLLM-Crafted Narratives Exploit Manipulated Visual Contexts](https://openaccess.thecvf.com/content/CVPR2026/papers/Zhang_The_Coherence_Trap_When_MLLM-Crafted_Narratives_Exploit_Manipulated_Visual_Contexts_CVPR_2026_paper.pdf) | CVPR 2026 | `[M]` | AMD, Image–Text Manipulation Detection, Visual Grounding | [Code and checkpoint links](https://github.com/YcZhangSing/AMD) |
 | [WeVisForensics: Self-Evolving Agent for Omni AI-Generated Video Detection](https://arxiv.org/abs/2611.21373) | arXiv 2026 | `[V]` | Agentic Video Forensics, Adaptive Temporal Inspection, Visual Artifact Reasoning | [Code](https://github.com/Tencent/WeVisForensics) · [LoRA weights](https://huggingface.co/tencent/WeVisForensics) |
 | [Agentic Tool-Augmented Reasoning for Explainable Image Forgery Detection](https://arxiv.org/abs/2609.39066) | ACM MM 2026 (Oral) | `[I]` | ATAR, 22 Forensic Tools across 7 Domains, Dual-Stream Forensic Reasoning, Forensics Curriculum Learning | N/A |
 | [Evidence-Guided Detection, Localization and Explanation for Text-Centric Image Forensics](https://arxiv.org/abs/2609.02097) | ACM MM 2026 Challenge | `[I]` | Detector-Localizer-Reasoner Cascade, Iterative Difficulty-Aware Mining, Report-Mask Consistency | [GitHub](https://github.com/peifengLiu42/ACMMM26-evidence-guided-detector-localizer-reasoner-system) |

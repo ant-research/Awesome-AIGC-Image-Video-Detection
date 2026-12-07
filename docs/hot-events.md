@@ -13,6 +13,8 @@ Selected events in AI-generated image and video detection, provenance and real-w
 
 ### December 2026
 
+- **2026-12-03** · `Release` · [Black Forest Labs introduces FLUX 3.1 Image](https://bfl.ai/blog/flux-3-1) — The model supports mask-guided local edits and combines multiple reference images in a single generation.
+
 - **2026-12-02** · `Policy` · [EU marking and detection deadline takes effect for existing generative AI systems](https://ai-act-service-desk.ec.europa.eu/en/faq) — Providers of covered systems placed on the market before 2 August 2026 reach their Article 50(2) compliance deadline for machine-readable marking of synthetic outputs, including images and video.
 
 - **2026-12-02** · `Policy` · [Meta limits recommendations for unlabeled realistic AI content on Instagram and Facebook](https://about.fb.com/news/2024/04/metas-approach-to-labeling-ai-generated-content-and-manipulated-media/) — When Meta detects a realistic AI-generated post that needs a label, creators can disclose the use of AI or request a review to restore recommendation eligibility.

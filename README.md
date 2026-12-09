@@ -29,10 +29,11 @@ A curated collection of the latest research and resources on AI-Generated Image 
 
 ## 🔥 Hot Events
 
-> Last updated: 2026-12-08
+> Last updated: 2026-12-09
 
 <!-- Homepage limit: 20 events, including the two team results at the end. -->
 
+- 2026-12-08 · [Google releases Nano Banana 3 for layer-based image editing with SynthID and C2PA credentials](https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/)
 - 2026-12-08 · [阿里巴巴发布 HappyWan，支持多模态参考生成最长 45 秒的视频](https://docs.modelstudio.console.alibabacloud.com/zh/model-studio/happywan)
 - 2026-12-02 · [EU marking and detection deadline takes effect for existing generative AI systems](https://ai-act-service-desk.ec.europa.eu/en/faq)
 - 2026-11-26 · [inclusionAI releases Ming-Image-0.2-Design weights](https://huggingface.co/inclusionAI/Ming-Image-0.2-Design)
@@ -49,7 +50,6 @@ A curated collection of the latest research and resources on AI-Generated Image 
 - 2026-09-15 · [Apple introduces Reference Image for verifiable photography](https://security.apple.com/blog/apple-reference-image/)
 - 2026-09-07 · [最高法发布涉人工智能纠纷裁判意见](https://www.court.gov.cn/zixun/xiangqing/511101.html)
 - 2026-05-19 · [OpenAI announces image provenance and verification tools](https://openai.com/index/advancing-content-provenance/)
-- 2025-12-18 · [Gemini adds SynthID checks for Google AI video](https://blog.google/innovation-and-ai/products/verify-google-ai-videos-gemini-app/)
 - 2025-09-01 · [《人工智能生成合成内容标识办法》施行](https://www.cac.gov.cn/2025-03/14/c_1743654684782215.htm)
 - [⭐️ 蚂蚁安全实验室获CVPR26 AIGC图像检测挑战赛冠军](https://mp.weixin.qq.com/s/xlvP_rkyaLD0Pfp4g3Jwdw)
 - [⭐️ 蚂蚁安全实验室夺冠全球人脸防伪检测挑战赛](https://mp.weixin.qq.com/s/ZZMep9ETEavC99N-GyfRBQ)

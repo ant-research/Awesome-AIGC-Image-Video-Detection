@@ -13,6 +13,8 @@ Selected events in AI-generated image and video detection, provenance and real-w
 
 ### December 2026
 
+- **2026-12-08** · `Release` · [Google introduces Nano Banana 3](https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/) — The model separates images into editable layers. Generated and edited images carry both a SynthID watermark and C2PA Content Credentials.
+
 - **2026-12-08** · `Release` · [阿里巴巴发布 HappyWan 视频生成模型](https://docs.modelstudio.console.alibabacloud.com/zh/model-studio/happywan) — 支持图像、视频和音频参考输入，可生成最长 45 秒的视频，输出分辨率最高为 1080p。
 
 - **2026-12-03** · `Release` · [Black Forest Labs introduces FLUX 3.1 Image](https://bfl.ai/blog/flux-3-1) — The model supports mask-guided local edits and combines multiple reference images in a single generation.

@@ -13,9 +13,13 @@ Selected events in AI-generated image and video detection, provenance and real-w
 
 ### December 2026
 
+- **2026-12-09** · `Policy` · [抖音公布 AI 仿冒公众人物带货治理进展](https://news.bjd.com.cn/2026/12/09/12061033.shtml) — 据平台披露，在一起冒充已故音乐人的带货事件中，抖音累计处置逾万条仿冒视频，并永久关闭 418 个违规账号的电商权限。
+
 - **2026-12-08** · `Release` · [Google introduces Nano Banana 3](https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/) — The model separates images into editable layers. Generated and edited images carry both a SynthID watermark and C2PA Content Credentials.
 
 - **2026-12-08** · `Release` · [阿里巴巴发布 HappyWan 视频生成模型](https://docs.modelstudio.console.alibabacloud.com/zh/model-studio/happywan) — 支持图像、视频和音频参考输入，可生成最长 45 秒的视频，输出分辨率最高为 1080p。
+
+- **2026-12-04** · `Case` · [France’s Conseil d’État annuls the Vars municipal election over an AI-generated campaign video](https://www.conseil-etat.fr/fr/arianeweb/CE/decision/2026-12-04/516477) — The court found that a video impersonating a candidate circulated until polling day and compromised the integrity of a close vote.
 
 - **2026-12-03** · `Release` · [Black Forest Labs introduces FLUX 3.1 Image](https://bfl.ai/blog/flux-3-1) — The model supports mask-guided local edits and combines multiple reference images in a single generation.
 

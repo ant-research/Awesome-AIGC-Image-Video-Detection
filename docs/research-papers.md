@@ -131,6 +131,7 @@
 
 | Title | Venue & Year | Modality | Highlights/Keywords | Code |
 | --- | --- | --- | --- | --- |
+| [Video Forensic Self-Descriptions: Leveraging Temporally Distributed Forensic Microstructures for Zero-Shot Detection of AI-Generated Videos](https://arxiv.org/abs/2612.11557) | NeurIPS 2026 (Oral) | `[V]` | Real-Video Training, Appearance and Motion Prediction Residuals, Generator Attribution | [Code and checkpoints](https://github.com/arefazizpour/VFSD-NeurIPS2026) |
 | [Frozen DINO Localizes Image Edits Without a Localizer](https://arxiv.org/abs/2608.18968) | Arxiv 2026 | `[I]` | Training-free, Frozen DINO Patch-token Drift, Haar Perturbation, Edit Localization | [GitHub](https://github.com/VishalJ99/trail-image-edit-localization) |
 | [SPLIT: Training-Free AI-Generated and Partially Edited Video Detection via Spatial Patch-Level Incoherence and Temporal Roughness](https://arxiv.org/abs/2607.02886) | ECCV 2026 | `[V]` | Training-free, Patch-level Incoherence, Temporal Roughness, Ultra-low FPR | [GitHub](https://github.com/mldljyh/SPLIT) |
 | [Training-free Detection of Generated Videos via Spatial-Temporal Likelihoods](https://arxiv.org/pdf/2603.15026) | CVPR 2026 | `[V]` | Training-free, Zero-shot, Spatial-Temporal Likelihoods, ComGenVid Dataset | [GitHub](https://github.com/OmerBenHayun/STALL) |

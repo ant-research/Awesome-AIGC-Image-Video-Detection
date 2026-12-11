@@ -166,6 +166,8 @@
 
 | Title | Venue & Year | Modality | Highlights/Keywords | Code |
 | --- | --- | --- | --- | --- |
+| [Exposing the Provenance-as-Falsity Shortcut in Fake News Video Detection via Claim-Preserving T2V Regeneration](https://arxiv.org/abs/2612.14816) | AAAI 2027 | `[V]` | Claim-Preserving Regeneration, Provenance Bias, Video Misinformation Verification | [GitHub](https://github.com/TrustworthyComp/factsynth) |
+| [BIAS-ID: A Framework for Analyzing Transformation Biases in AI-Generated Image Detectors](https://arxiv.org/abs/2605.31153) | NeurIPS 2026 (Evaluations & Datasets) | `[I]` | Detector Evaluation, Transformation Bias, Robustness Analysis | [GitHub](https://github.com/jonasricker/biasid) |
 | [WildAIGC-Bench: Can AI Image Detectors Handle the Wild? A Benchmark of Generated and Edited Images in Online Circulation](https://www.alphaxiv.org/pdf/2610.28087) | arXiv 2026 | `[I]` | [Benchmark] In-the-wild evaluation on generated and edited images circulating online | [GitHub](https://github.com/YuZijian/WildAIGC-Bench) |
 | [DF26: We Cannot Tell Fake From Real Anymore](https://arxiv.org/abs/2609.07369) | Arxiv 2026 | `[V]` | [Benchmark] 2,691 Public-Speaking Videos, 7 Modern T2V/I2V Models, Human & SOTA Detectors Near Chance, Distribution-Shift Robustness | N/A |
 | [APT: Anchor-aligned Perturbations for Tamper Localization in Fully Regenerated Images](https://arxiv.org/abs/2608.30656) | ECCV 2026 | `[I]` | [Proactive Forensics] Semi-Fragile Latent Perturbation, Fully Regenerated (Inpainting) Setting, Anchor-Direction Alignment | N/A |

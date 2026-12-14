@@ -13,11 +13,17 @@ Selected events in AI-generated image and video detection, provenance and real-w
 
 ### December 2026
 
+- **2026-12-13** · `Case` · [20 Minutes investigates a viral clip of a supposed 800-metre cliff dive](https://www.20minutes.fr/societe/4269330-20261213-plonge-800-metres-hauteur-survit-seulement-monde-imaginaire-x) — The outlet reported 11.6 million views on one X post and identified visual inconsistencies in the fall. Its fact-check concluded that the clip was likely AI-generated.
+
+- **2026-12-10** · `Release` · [SenseNova releases Realita V1.0 inference code for interactive digital humans](https://github.com/OpenSenseNova/SenseNova-Realita) — The model streams speech and motion together and accepts new motion instructions during generation. The team demonstrated a continuous 24-hour run with one character. [Weights](https://huggingface.co/sensenova/SenseNova-Realita-V1.0)
+
 - **2026-12-09** · `Policy` · [抖音公布 AI 仿冒公众人物带货治理进展](https://news.bjd.com.cn/2026/12/09/12061033.shtml) — 据平台披露，在一起冒充已故音乐人的带货事件中，抖音累计处置逾万条仿冒视频，并永久关闭 418 个违规账号的电商权限。
 
 - **2026-12-08** · `Release` · [Google introduces Nano Banana 3](https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/) — The model separates images into editable layers. Generated and edited images carry both a SynthID watermark and C2PA Content Credentials.
 
 - **2026-12-08** · `Release` · [阿里巴巴发布 HappyWan 视频生成模型](https://docs.modelstudio.console.alibabacloud.com/zh/model-studio/happywan) — 支持图像、视频和音频参考输入，可生成最长 45 秒的视频，输出分辨率最高为 1080p。
+
+- **2026-12-08** · `Policy` · [Oversight Board calls for an AI label on a video depicting a Buddhist monk](https://www.oversightboard.com/news/meta-must-bring-in-new-measures-to-better-identify-ai-scam-content/) — The Board upheld Meta’s decision to keep the video online and recommended clearer rules for identifying potential charity scams.
 
 - **2026-12-07** · `Release` · [YouTube expands likeness detection to its mobile apps](https://www.youtube.com/watch?v=YQLiELVJISQ) — Signed-in users, including those without a channel, can enroll on iOS or Android, review potential AI-generated or altered matches of their face, and request removal.
 

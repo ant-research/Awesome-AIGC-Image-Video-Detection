@@ -13,9 +13,13 @@ Selected events in AI-generated image and video detection, provenance and real-w
 
 ### December 2026
 
+- **2026-12-14** · `Release` · [可灵 4.5 开放预览，支持生成最长 45 秒的有声视频](https://www.ithome.com/1/041/808.htm) — 预览版支持 3 至 45 秒的 1080p 视频生成。[Runway API release notes](https://docs.dev.runwayml.com/changelog/)
+
 - **2026-12-13** · `Case` · [20 Minutes investigates a viral clip of a supposed 800-metre cliff dive](https://www.20minutes.fr/societe/4269330-20261213-plonge-800-metres-hauteur-survit-seulement-monde-imaginaire-x) — The outlet reported 11.6 million views on one X post and identified visual inconsistencies in the fall. Its fact-check concluded that the clip was likely AI-generated.
 
 - **2026-12-10** · `Release` · [SenseNova releases Realita V1.0 inference code for interactive digital humans](https://github.com/OpenSenseNova/SenseNova-Realita) — The model streams speech and motion together and accepts new motion instructions during generation. The team demonstrated a continuous 24-hour run with one character. [Weights](https://huggingface.co/sensenova/SenseNova-Realita-V1.0)
+
+- **2026-12-09** · `Release` · [Midjourney makes V9 its default image model](https://docs.midjourney.com/hc/en-us/articles/32199405667853-Version) — V9 improves text rendering and supports longer prompts.
 
 - **2026-12-09** · `Policy` · [抖音公布 AI 仿冒公众人物带货治理进展](https://news.bjd.com.cn/2026/12/09/12061033.shtml) — 据平台披露，在一起冒充已故音乐人的带货事件中，抖音累计处置逾万条仿冒视频，并永久关闭 418 个违规账号的电商权限。
 
@@ -49,7 +53,7 @@ Selected events in AI-generated image and video detection, provenance and real-w
 
 - **2026-11-23** · `Case` · [US states sue over sexualized images generated with Grok](https://apnews.com/article/452cc64e7169a55868f797982d0e8238) — The lawsuits concern the use of Grok to generate nonconsensual sexualized images.
 
-- **2026-11-19** · `Release` · [Ideogram releases 4.6 for mask-guided image editing](https://ideogram.ai/models/4.6/) — An optional mask targets local changes across successive edits, with output at up to 4K resolution.
+- **2026-11-19** · `Release` · [Ideogram releases 4.6 for mask-guided image editing](https://ideogram.ai/models/4.6/) — An optional mask targets local changes across successive edits, with output at up to 4K resolution. On December 9, Ideogram made the 9.3B [4.6 Dev editing weights](https://huggingface.co/ideogram-ai/Ideogram-4.6-dev) available through gated access.
 
 - **2026-11-17** · `Release` · [Microsoft releases MAI Image 2.7 and Flash for image generation and localized editing](https://microsoft.ai/news/introducing-mai-image-2-7/) — Both models entered public preview on Microsoft Foundry. They support targeted changes to objects within an existing image.
 

@@ -29,10 +29,12 @@ A curated collection of the latest research and resources on AI-Generated Image 
 
 ## 🔥 Hot Events
 
-> Last updated: 2026-12-10
+> Last updated: 2026-12-15
 
 <!-- Homepage limit: 20 events, including the two team results at the end. -->
 
+- 2026-12-14 · [可灵 4.5 开放预览，支持生成最长 45 秒的有声视频](https://www.ithome.com/1/041/808.htm)
+- 2026-12-09 · [Midjourney makes V9 its default image model](https://docs.midjourney.com/hc/en-us/articles/32199405667853-Version)
 - 2026-12-08 · [Google releases Nano Banana 3 for layer-based image editing with SynthID and C2PA credentials](https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/)
 - 2026-12-08 · [阿里巴巴发布 HappyWan，支持多模态参考生成最长 45 秒的视频](https://docs.modelstudio.console.alibabacloud.com/zh/model-studio/happywan)
 - 2026-12-04 · [France’s Conseil d’État annuls the Vars municipal election over an AI-generated campaign video](https://www.conseil-etat.fr/fr/arianeweb/CE/decision/2026-12-04/516477)
@@ -41,11 +43,9 @@ A curated collection of the latest research and resources on AI-Generated Image 
 - 2026-11-24 · [Sand.ai launches MAGI-2 for up to 30 seconds of synchronized audio and video](https://sand.ai/blog/magi-2)
 - 2026-11-24 · [公安部网安局公布10起使用AI工具编造传播网络谣言案例](https://society.people.com.cn/n1/2026/1124/c1008-40839556.html)
 - 2026-11-23 · [US states sue over sexualized images generated with Grok](https://apnews.com/article/452cc64e7169a55868f797982d0e8238)
-- 2026-11-11 · [MiniMax releases H3-Image weights for 4K image generation and editing](https://www.minimax.io/blog/minimax-h3-image)
 - 2026-11-04 · [OpenAI releases Images 2.6 with animated GIF generation and finer editing controls](https://openai.com/index/introducing-images-2-6/)
 - 2026-10-27 · [UK police report £24.3 million in losses from AI-enabled investment scams](https://www.cityoflondon.police.uk/news/city-of-london/news/2026/october/report-fraud-warning-after-24.3-million-stolen-through-ai-enabled-investment-endorsement-schemes/)
 - 2026-10-27 · [DeepMind introduces Genie 4](https://deepmind.google/blog/genie-4-a-new-generation-of-world-simulation/)
-- 2026-10-15 · [快手发布可灵 4.0，支持最长 30 秒的视频生成](https://ir.kuaishou.com/zh-hans/news-releases/news-release-details/kelingaixinyidaimoxingklin1g-40zhengshishangxian/)
 - 2026-10-10 · [Nikon withdraws microscopy video prize after reviewing AI use](https://www.abc.net.au/news/2026-10-10/winner-of-nikon-small-world-in-motion-competition-ai-generated/107251164)
 - 2026-09-15 · [Apple introduces Reference Image for verifiable photography](https://security.apple.com/blog/apple-reference-image/)
 - 2026-09-07 · [最高法发布涉人工智能纠纷裁判意见](https://www.court.gov.cn/zixun/xiangqing/511101.html)

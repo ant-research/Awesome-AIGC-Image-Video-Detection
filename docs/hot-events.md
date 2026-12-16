@@ -13,6 +13,8 @@ Selected events in AI-generated image and video detection, provenance and real-w
 
 ### December 2026
 
+- **2026-12-15** · `Release` · [PixVerse launches V7](https://pixverse.ai/en/blog/pixverse-unveils-v7) — Its beta mode generates up to 60 seconds of continuous video with native audio in one pass. Creators can time actions in 0.1-second increments.
+
 - **2026-12-14** · `Release` · [可灵 4.5 开放预览，支持生成最长 45 秒的有声视频](https://www.ithome.com/1/041/808.htm) — 预览版支持 3 至 45 秒的 1080p 视频生成。[Runway API release notes](https://docs.dev.runwayml.com/changelog/)
 
 - **2026-12-13** · `Case` · [20 Minutes investigates a viral clip of a supposed 800-metre cliff dive](https://www.20minutes.fr/societe/4269330-20261213-plonge-800-metres-hauteur-survit-seulement-monde-imaginaire-x) — The outlet reported 11.6 million views on one X post and identified visual inconsistencies in the fall. Its fact-check concluded that the clip was likely AI-generated.

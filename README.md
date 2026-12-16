@@ -216,6 +216,7 @@ A curated collection of the latest research and resources on AI-Generated Image 
 
 - **美亚鉴真** - 微信小程序搜索 **美亚鉴真**
 - **SiliconSignature** - [GitHub](https://github.com/Agnuxo1/Secure_image_generation_with_ASIC_signature) - Hardware-bound image authentication using ASIC PoW nonces for unforgeable provenance certification
+- **RAIW Source Classify (`raiw-source-classify`)** - [GitHub](https://github.com/wiltodelta/raiw-source-classify) | [Hugging Face](https://huggingface.co/wiltodelta/raiw-source-classify) | [20-Detector Leaderboard](https://huggingface.co/spaces/wiltodelta/ai-image-detector-leaderboard) - Apache-2.0, 61 MB CPU-only ONNX AI image detector and open-set 10-provider/version classifier (0.0% FPR on 200 real non-AI traps, 2.45% FPR / 93.24% F1 on AI Detector Arena v0.1)
 - **EyeSift** - [Website](https://www.eyesift.com/) - Free online AI text/image/video/audio detector with detailed per-model benchmarks
 - **Hive Moderation** - [Website](https://thehive.ai/demos/ai-generated-content-detection)
 - **Tencent Zhuque AI Detection Assistant** - [Website](https://matrix.tencent.com/ai-detect/ai_gen_txt)

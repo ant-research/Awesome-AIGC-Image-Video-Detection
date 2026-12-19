@@ -72,6 +72,7 @@
 
 | Title | Venue & Year | Modality | Highlights/Keywords | Code |
 | --- | --- | --- | --- | --- |
+| [Smoothing the Semantic Landscape: Generalizable AI-Generated Image Detection via Text-Induced Flatness](https://doi.org/10.1145/3767308.3836264) | ACM MM 2026 | `[I]` | SLS, CLIP, Text-Induced Flatness, Cross-Generator Generalization | [Training and evaluation code](https://github.com/Yanmou-Hui/SLS) |
 | [ForensicConcept: Transferable Forensic Concepts for AIGI Detection](https://proceedings.mlr.press/v306/zhou26bt.html) | ICML 2026 | `[I]` | Forensic Concept Codebooks, Patch Attribution, Cross-Backbone Transfer | [Code](https://github.com/EthanAdamm/FORENSICCONCEPT) · [Weights](https://huggingface.co/ethan225/ForensicConcept) |
 | [Where Detectors Fail: Probing Generative Space for Generalizable AI-Generated Image Detection](https://proceedings.mlr.press/v306/cao26s.html) | ICML 2026 | `[I]` | Detector-Guided Sampling, Hard Examples, Cross-Generator Generalization | [Code](https://github.com/Amamiya-C/PROBE-AIGI-Detection) · [Detector weights](https://www.modelscope.cn/models/shuinishaojiu/PROBE-AIGI-Detection) |
 | [NS-Net: Decoupling CLIP Semantic Information through NULL-Space for Generalizable AI-Generated Image Detection](https://arxiv.org/abs/2508.01248) | IEEE Transactions on Multimedia 2026 (accepted) | `[I]` | CLIP, Null-Space Projection, Cross-Generator Generalization | [GitHub](https://github.com/HorizonTEL/NS-Net) |
@@ -155,6 +156,7 @@
 
 | Title | Venue & Year | Modality | Highlights/Keywords | Code |
 | --- | --- | --- | --- | --- |
+| [Online Continual AI-Generated Image Detection via Residual Expert Adaptation](https://arxiv.org/abs/2612.23897) | AAAI 2027 | `[I]` | RACE, Low-Rank Residual Experts, Online Continual Learning | [Code](https://github.com/iamwangyabin/RACE) · [Weights](https://huggingface.co/nebula/RACE) |
 | [Preserving Knowledge across Space and Time for Continual Video Deepfake Detection](https://arxiv.org/abs/2609.03446) | ECCV 2026 | `[V]` | Modality-Specific Frequency Distillation, Spatial/Temporal/Spatiotemporal Decomposition, Cross-Modality Decorrelation | [GitHub](https://github.com/rama0126/MSFD) |
 | [Automated In-the-Wild Data Collection for Continual AI Generated Image Detection](https://doi.org/10.1145/3810988.3812662) · [arXiv](https://arxiv.org/pdf/2605.02567) | MAD 2026 (ACM Workshop) | `[I]` | Continual Learning, Continual Data Collection | [GitHub](https://github.com/mever-team/WildFC) |
 | [IncreFA: Breaking the Static Wall of Generative Model Attribution](https://openaccess.thecvf.com/content/CVPR2026/html/Qin_IncreFA_Breaking_the_Static_Wall_of_Generative_Model_Attribution_CVPR_2026_paper.html) | CVPR 2026 | `[I]` | Incremental Learning, Generative Model Attribution | [GitHub](https://github.com/Ant0ny44/IncreFA) |

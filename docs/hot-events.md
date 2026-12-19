@@ -13,6 +13,8 @@ Selected events in AI-generated image and video detection, provenance and real-w
 
 ### December 2026
 
+- **2026-12-17** · `Case` · [AI短剧角色换脸“撞脸”知名演员，法院认定制作方侵害肖像权](https://www.bjswzfw.gov.cn/sa1/ajbb/202612/t20261217_1683178.html) — 北京互联网法院认定，涉案短剧中的两处换脸片段足以让公众识别出原告，判令制作方公开致歉并赔偿经济损失。
+
 - **2026-12-16** · `Release` · [字节跳动发布 Seedance 2.6，进一步提升视频生成的运动稳定性、多模态编辑与镜头调度能力](https://www.ithome.com/1/042/676.htm) — 旗舰版已开放在线体验和 API 调用，支持以图像、视频和音频为参考生成最长 30 秒的视频。[火山引擎官方文档](https://docs.volcengine.com/docs/ark/seedance-2-5-and-2-6?lang=en&redirect=1)
 
 - **2026-12-15** · `Release` · [PixVerse launches V7](https://pixverse.ai/en/blog/pixverse-unveils-v7) — Its beta mode generates up to 60 seconds of continuous video with native audio in one pass. Creators can time actions in 0.1-second increments.

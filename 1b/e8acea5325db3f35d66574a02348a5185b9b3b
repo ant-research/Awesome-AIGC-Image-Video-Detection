@@ -1,0 +1,28 @@
+docs/benchmarks-and-datasets.md
+  s_aa1b1a4420ec1d::t_39e700856976af 12
+README.md
+  s_aa1b1a4420ec1d::t_c18333d5d61e47 72,178
+docs/research-papers.md
+  s_aa1b1a4420ec1d::t_39e700856976af 75,159
+docs/hot-events.md
+  s_aa1b1a4420ec1d::t_39e700856976af 16-17
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "1be8acea5325db3f35d66574a02348a5185b9b3b",
+  "prompts": {},
+  "sessions": {
+    "s_aa1b1a4420ec1d": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1aade-eea4-7e50-9b99-daaa7754c938",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "YuZijian <yuzijian.yzj@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_c18333d5d61e47": 12
+  }
+}

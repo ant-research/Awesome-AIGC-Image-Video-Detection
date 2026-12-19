@@ -13,6 +13,8 @@ Selected events in AI-generated image and video detection, provenance and real-w
 
 ### December 2026
 
+- **2026-12-16** · `Release` · [字节跳动发布 Seedance 2.6，进一步提升视频生成的运动稳定性、多模态编辑与镜头调度能力](https://www.ithome.com/1/042/676.htm) — 旗舰版已开放在线体验和 API 调用，支持以图像、视频和音频为参考生成最长 30 秒的视频。[火山引擎官方文档](https://docs.volcengine.com/docs/ark/seedance-2-5-and-2-6?lang=en&redirect=1)
+
 - **2026-12-15** · `Release` · [PixVerse launches V7](https://pixverse.ai/en/blog/pixverse-unveils-v7) — Its beta mode generates up to 60 seconds of continuous video with native audio in one pass. Creators can time actions in 0.1-second increments.
 
 - **2026-12-14** · `Release` · [可灵 4.5 开放预览，支持生成最长 45 秒的有声视频](https://www.ithome.com/1/041/808.htm) — 预览版支持 3 至 45 秒的 1080p 视频生成。[Runway API release notes](https://docs.dev.runwayml.com/changelog/)
